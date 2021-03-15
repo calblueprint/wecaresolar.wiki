@@ -4,4 +4,6 @@
 * Figma Prototypes
 ## Developer Documentation
 Features
-Features: Manuals
+* Manuals
+** Videos
+* Favorites
