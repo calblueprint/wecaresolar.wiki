@@ -1,9 +1,9 @@
-## Admin Guide
+### Admin Guide
 * Airtable
-## Design Documentation
+### Design Documentation
 * Figma Prototypes
-## Developer Documentation
-Features
-* Manuals
-** Videos
-* Favorites
+### Developer Documentation
+**Features**
+- Manuals
+- Videos
+- Favorites
