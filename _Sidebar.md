@@ -3,4 +3,5 @@
 ## Design Documentation
 * Figma Prototypes
 ## Developer Documentation
-### Features
+Features
+Features: Manuals
