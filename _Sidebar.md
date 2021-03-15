@@ -3,7 +3,12 @@
 ### Design Documentation
 * Figma Prototypes
 ### Developer Documentation
-**Features**
+**User-Facing Features**
 - Manuals
-- Videos
 - Favorites
+- Interactive Suitcase
+- Troubleshooting
+- Settings
+- Search
+- Navigation Bar 
+**Backend**
