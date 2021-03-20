@@ -1,1 +1,20 @@
-Welcome to the wecaresolar wiki!
+### Welcome to the **We Care Solar - Progressive Web App** wiki!
+_Last Updated: March 20, 2021_
+
+Administrative Guide
+Introduction
+
+
+Branches
+master: complete version of the web-app
+
+Engineering Documentation
+
+Design Documentation
+
+
+Useful skills for someone to continue development
+Required:
+
+Familiar with JavaScript
+Familiar with React
