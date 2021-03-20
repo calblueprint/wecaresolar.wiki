@@ -1,0 +1,2 @@
+- Retrieving Favorited Resources
+- Filtering by Type and Topic
