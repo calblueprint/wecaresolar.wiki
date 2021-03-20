@@ -1,4 +1,4 @@
-### Welcome to the **We Care Solar - Progressive Web App** wiki!
+### Welcome to the _**We Care Solar - Progressive Web App**_ wiki!
 _Last Updated: March 20, 2021_
 
 Administrative Guide
